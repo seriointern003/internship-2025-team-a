@@ -1,0 +1,126 @@
+{
+  "temperatureGetLatestURL": "",
+  "humidityGetLatestURL": "",
+  "discomfortGetLatestURL": "",
+  "fanGetLatestURL": "",
+  "fanPostURL": "",
+  "timeoutSeconds": 5,
+  "statuses": [
+    {
+      "statusCode": "100",
+      "statusMessage": "温度データを取得した"
+    },
+    {
+      "statusCode": "101",
+      "statusMessage": "温度データを取得するリクエストの実行は失敗"
+    },
+    {
+      "statusCode": "102",
+      "statusMessage": "温度データのリンクにアクセス失敗"
+    },
+    {
+      "statusCode": "103",
+      "statusMessage": "温度データを取得できなかった"
+    },
+    {
+      "statusCode": "104",
+      "statusMessage": "温度データのリクエストの作成が失敗"
+    },
+    {
+      "statusCode": "199",
+      "statusMessage": "温度データのリクエストに想定外エラーが発生した"
+    },
+    {
+      "statusCode": "200",
+      "statusMessage": "湿度データを取得した"
+    },
+    {
+      "statusCode": "201",
+      "statusMessage": "湿度データを取得するリクエストの実行は失敗"
+    },
+    {
+      "statusCode": "202",
+      "statusMessage": "湿度データのリンクにアクセス失敗"
+    },
+    {
+      "statusCode": "203",
+      "statusMessage": "湿度データを取得できなかった"
+    },
+    {
+      "statusCode": "204",
+      "statusMessage": "湿度データのリクエストの作成が失敗"
+    },
+    {
+      "statusCode": "299",
+      "statusMessage": "温度データのリクエストに想定外エラーが発生した"
+    },
+    {
+      "statusCode": "300",
+      "statusMessage": "不快指数データを取得した"
+    },
+    {
+      "statusCode": "301",
+      "statusMessage": "不快指数データを取得するリクエストの実行は失敗"
+    },
+    {
+      "statusCode": "302",
+      "statusMessage": "不快指数データのリンクにアクセス失敗"
+    },
+    {
+      "statusCode": "303",
+      "statusMessage": "不快指数データを取得できなかった"
+    },
+    {
+      "statusCode": "304",
+      "statusMessage": "不快指数データのリクエストの作成が失敗"
+    },
+    {
+      "statusCode": "399",
+      "statusMessage": "不快指数データのリクエストに想定外エラーが発生した"
+    },
+    {
+      "statusCode": "400",
+      "statusMessage": "ファンデータを取得した"
+    },
+    {
+      "statusCode": "401",
+      "statusMessage": "ファンデータを取得するリクエストの実行は失敗"
+    },
+    {
+      "statusCode": "402",
+      "statusMessage": "ファンデータのリンクにアクセス失敗"
+    },
+    {
+      "statusCode": "403",
+      "statusMessage": "ファンデータを取得できなかった"
+    },
+    {
+      "statusCode": "404",
+      "statusMessage": "ファンデータのリクエストの作成が失敗"
+    },
+    {
+      "statusCode": "499",
+      "statusMessage": "ファンデータのリクエストに想定外エラーが発生した"
+    },
+    {
+      "statusCode": "500",
+      "statusMessage": "ファンの状態を更新した"
+    },
+    {
+      "statusCode": "501",
+      "statusMessage": "ファンの状態を更新するリクエストの実行が失敗"
+    },
+    {
+      "statusCode": "502",
+      "statusMessage": "ファンの状態を更新するリンクにアクセス失敗"
+    },
+    {
+      "statusCode": "503",
+      "statusMessage": "ファンの状態を更新するリクエストの作成が失敗"
+    },
+    {
+      "statusCode": "599",
+      "statusMessage": "ファンの状態を更新するリクエストに想定外エラーが発生した"
+    }
+  ]
+}

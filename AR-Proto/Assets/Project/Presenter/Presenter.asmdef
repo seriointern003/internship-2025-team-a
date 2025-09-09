@@ -1,0 +1,17 @@
+{
+    "name": "Presenter",
+    "rootNamespace": "Intern2022_AR.Presenter",
+    "references": [
+        "GUID:3dcadd5a8fc345540ad38b69a1f0fabb",
+        "GUID:fe7b6cb666367a446a3cd0c4f67422be"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

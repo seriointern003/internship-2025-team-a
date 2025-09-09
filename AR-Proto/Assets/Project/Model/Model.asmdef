@@ -1,0 +1,16 @@
+{
+    "name": "Model",
+    "rootNamespace": "Intern2022_AR.Model",
+    "references": [
+        "GUID:9355cfc57339b0841addfccc03f737d2"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
